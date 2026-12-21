@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Frequency of Light</title>
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9eacd0"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6577a6"/><stop offset="1" stop-color="#232b45"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#05060b"/>
+  <g transform="translate(-1 6)">
+    <path d="M26 12 42 46 56 40 40 6Z" fill="url(#s)" stroke="#c9d3ee" stroke-opacity=".55" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M26 12 10 46H42Z" fill="url(#f)" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M26 12 40 6" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M26 12 42 46" stroke="#ffffff" stroke-opacity=".7" stroke-width="1.2"/>
+  </g>
+</svg>
